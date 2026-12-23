@@ -1,0 +1,12 @@
+num=0
+soma=0
+media=0
+qtd=0
+while(True):
+    num=int(input())
+    if(num<0):
+        break
+    soma+=num
+    qtd+=1
+media=soma/qtd
+print(f'{media:.2f}')
